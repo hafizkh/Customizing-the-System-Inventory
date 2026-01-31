@@ -177,7 +177,7 @@ By customizing the Syscollector configuration and reviewing the results in the W
 
 ## 📥 Download the Full Tutorial (PDF)
 
-[👉 Download PDF](../Customize%20Syscollector%20inventory.pdf)
+[👉 Download PDF](./Customize%20Syscollector%20inventory.pdf)
 
 ---
 
